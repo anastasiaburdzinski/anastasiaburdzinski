@@ -1,32 +1,36 @@
 <div align="center">
-  
-# Hello, I'm Anastazja
 
-### I am a student and an artist who is learning how to code
+<img src="https://capsule-render.vercel.app/api?type=blur&color=gradient&height=350&section=header&text=Hi,%20I'm%20Anastazja&fontSize=70&fontColor=ffffff&fontFamily=TimesNewRoman20%&fontAlign=50" />
 
-</div>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=30&pause=1000&color=FFFFFFFF&center=true&width=435&lines=Student+and+artist+learning+to+code)](https://git.io/typing-svg)
+
+<div align="center">
 
 <table width="100%">
-<tr>
-<td width="60%" valign="middle">
+  <tr>
+    <td width="50%" align="center">
+      <h2>My Projects</h2>
+      <p><em>in progress</em></p>
+      <ul align="left">
+        <li>Project 01: Measuring Lesion Volume in ImageJ</li>
+        <li>Project 02: Applications of Network Analysis</li>
+        <li>Project 03: Short Animations</li>
+      </ul>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://www.tiktok.com/@artbyanastazja?is_from_webapp=1&sender_device=pc">
+        <img src="images/buzzing.jpeg" alt="Buzzing - watch on TikTok" width="400" />
+      </a>
+      <br />
+      <em>Original sketch · Personalized art</em><br />
+      <a href="https://www.tiktok.com/@artbyanastazja?is_from_webapp=1&sender_device=pc">▶️ See on TikTok</a>
+    </td>
+  </tr>
+</table>
 
-### My Projects 
-*in progress*
-- Project 01: Text/symbol animations
-- Project 02: Network analysis applications of graph theory
-- Project 03: Measuring Lesion volumes in ImageJ
+<div align="center">
 
-
-</td>
-<td width="40%" align="center" valign="middle">
-
-<a href="https://www.tiktok.com/@artbyanastazja/video/7684793770331606285?lang=en">
-  <img src="IMG_3694.png" alt="Original Sketch" border="0">
-</a>
-
-<br />
-<em>Original sketch · Personalized art</em><br />
-<a href="https://www.tiktok.com/@artbyanastazja/video/7684793770331606285">▶ See on TikTok</a>
+</div>
 
 </td>
 </tr>
@@ -36,7 +40,8 @@
 
 <div align="center">
 
-### Tools
+<h3 align="center">Tools</h3>
+
 Python · NetworkX · Matplotlib · SciPy · R · PsychoPy 
 
 
@@ -48,14 +53,11 @@ Python · NetworkX · Matplotlib · SciPy · R · PsychoPy
 
 <div align="center">
 
-## Contact
+<h3 align="center">Contact</h3>
 
-For inquiries about art
+For inquiries about art: [artbyanastazja@gmail.com](mailto:artbyanastazja@gmail.com)
 
-[**artbyanastazja@gmail.com**]
-
-For other inquiries or collaborations
-[**anastasiaburdzinski@gmail.com**]
+For other inquiries and collaboratiosn: [anastasiaburdzinski@gmail.com](mailto:anastasiaburdzinski@gmail.com)
 
 
 
