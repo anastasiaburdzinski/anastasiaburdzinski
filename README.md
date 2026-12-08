@@ -8,7 +8,9 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" align="center">
+    <td width="60%" align="center">
+      <h3>Undergraduate studying psychology</h3>
+      <h3>Interested in Neuroscience, Data Analysis, Art</h3>
       <h2>My Projects</h2>
       <p><em>in progress</em></p>
       <ul align="left">
@@ -17,7 +19,7 @@
         <li>Project 03: Short Animations</li>
       </ul>
     </td>
-    <td width="50%" align="center">
+    <td width="40%" align="center">
       <a href="https://www.tiktok.com/@artbyanastazja?is_from_webapp=1&sender_device=pc">
         <img src="images/buzzing.jpeg" alt="Buzzing - watch on TikTok" width="400" />
       </a>
