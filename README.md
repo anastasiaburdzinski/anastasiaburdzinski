@@ -15,8 +15,8 @@
       <h2>My Projects</h2>
       <p><em>in progress</em></p>
       <ul align="left">
-        <li>Project 01: Measuring Lesion Volume in ImageJ</li>
-        <li>Project 02: Applications of Network Analysis</li>
+        <li>Project 01: Automating Lesion Area Measurements in ImageJ</li>
+        <li>Project 02: Applications of Network Analysis to Speech</li>
         <li>Project 03: Short Animations</li>
       </ul>
     </td>
