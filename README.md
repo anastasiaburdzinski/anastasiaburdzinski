@@ -60,7 +60,7 @@ Python · NetworkX · Matplotlib · SciPy · R · PsychoPy
 
 For inquiries about art: [artbyanastazja@gmail.com](mailto:artbyanastazja@gmail.com)
 
-For other inquiries and collaboratiosn: [anastasiaburdzinski@gmail.com](mailto:anastasiaburdzinski@gmail.com)
+For other inquiries and collaborations: [anastasiaburdzinski@gmail.com](mailto:anastasiaburdzinski@gmail.com)
 
 
 
