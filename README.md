@@ -10,7 +10,8 @@
   <tr>
     <td width="60%" align="center">
       <h3>Undergraduate studying psychology</h3>
-      <h3>Interested in Neuroscience, Computational Science, Art</h3>
+      <h3>Interested in Neuroscience, Psychology, Computational Science</h3>
+      <h3>Findings ways to integrate my artistic skills</h3>
       <h2>My Projects</h2>
       <p><em>in progress</em></p>
       <ul align="left">
